@@ -2,3 +2,106 @@ body{
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
 }
+body {
+  max-width: 70rem;
+  margin: 0 auto;
+  background-color: #f5f3eb;
+  color: #23382f;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.125rem;
+}
+
+header {
+  padding-bottom: 1.5rem;
+  background-color: #e1eee2;
+}
+
+nav {
+  background-color: #173c32;
+  text-align: center;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0.5rem 0;
+}
+
+li {
+  display: inline-block;
+  width: 30%;
+  vertical-align: middle;
+}
+
+nav a {
+  display: block;
+  padding: 0.65rem 0.25rem;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: #f5e7bf;
+  color: #173c32;
+}
+
+header img {
+  display: block;
+  max-width: 75%;
+  height: auto;
+  margin: 1.5rem auto 0;
+  border-radius: 0.75rem;
+}
+
+h1 {
+  margin: 0.75rem 1rem 0;
+  color: #173c32;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  text-align: center;
+}
+
+main {
+  padding: 1.5rem clamp(1rem, 5vw, 3rem);
+  background-color: #fffdf6;
+  font-size: 1.0625rem;
+}
+
+main p,
+footer p {
+  max-width: 65ch;
+  margin: 0 auto 1rem;
+}
+
+p {
+  line-height: 1.65;
+}
+
+main > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 0.75rem;
+}
+
+main img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+footer {
+  padding: 1.25rem clamp(1rem, 5vw, 3rem);
+  background-color: #dbe9df;
+  font-size: 1rem;
+}
+
+footer p:last-child {
+  margin-bottom: 0;
+}
+
+main a,
+footer a {
+  color: #145647;
+}
