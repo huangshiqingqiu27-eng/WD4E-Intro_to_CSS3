@@ -1,0 +1,143 @@
+body {
+  max-width: 70rem;
+  margin: 0 auto;
+  background-color: #f5f3eb;
+  color: #23382f;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.125rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1;
+  padding: 0.65rem 1rem;
+  transform: translateY(calc(-100% - 1rem));
+  background-color: #fff;
+  color: #173c32;
+}
+
+.skip-link:focus {
+  transform: none;
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+
+header {
+  padding-bottom: 1.5rem;
+  background-color: #e1eee2;
+  text-align: center;
+}
+
+nav {
+  display: inline-block;
+  width: 80%;
+  background-color: #173c32;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0.5rem 0;
+  list-style: none;
+}
+
+/* Homework 1 list item styles
+li {
+  display: inline-block;
+  width: 30%;
+  vertical-align: middle;
+}
+*/
+
+nav a {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: #f5e7bf;
+  color: #173c32;
+}
+
+nav img {
+  width: 10%;
+  height: auto;
+  margin: 0.5rem auto;
+  border-radius: 0.75rem;
+}
+
+h1 {
+  margin: 0.75rem 1rem 0;
+  color: #173c32;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  text-align: center;
+}
+
+main {
+  padding: 1.5rem clamp(1rem, 5vw, 3rem);
+  background-color: #fffdf6;
+  font-size: 1.0625rem;
+}
+
+main p,
+footer p {
+  max-width: 65ch;
+  margin: 0 auto 1rem;
+}
+
+p {
+  line-height: 1.65;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-evenly;
+  align-items: start;
+  row-gap: 1rem;
+}
+
+.grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 1rem;
+}
+
+.flex img {
+  align-self: flex-start;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+footer {
+  padding: 1.25rem clamp(1rem, 5vw, 3rem);
+  background-color: #dbe9df;
+  font-size: 1rem;
+}
+
+footer p:last-child {
+  margin-bottom: 0;
+}
+
+main a,
+footer a {
+  color: #145647;
+}
